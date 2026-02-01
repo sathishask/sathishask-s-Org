@@ -1,0 +1,8 @@
+{
+  "name": "Nermarai Tuition Manager",
+  "description": "A comprehensive tuition management platform featuring student tracking, automated homework assignment, fee management, attendance logging, and real-time AI-assisted communication.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
